@@ -29,12 +29,18 @@
 
 ## 5. Build Today
 
-- [ ] Implement Linear Regression using NumPy without scikit-learn.
-- [ ] Implement Gradient Descent.
-- [ ] Plot the decreasing cost function.
+- [x] Implemented Linear Regression using NumPy without scikit-learn.
+- [x] Implemented Gradient Descent to optimize weight and bias.
+- [x] Implemented the Mean Squared Error (MSE) cost function.
+- [x] Plotted the fitted regression line.
+- [x] Visualized the decreasing cost function.
+- [x] Successfully executed the Python program.
+- [x] Pushed the implementation to GitHub.
 
 ## Key Takeaway
 
 Understood how mathematical foundations, machine learning, system design and developer tools work together in AI development.
 
-**Status:** Theoretical learning covered. Practical implementation pending.
+**Status:** Theoretical learning and practical implementation completed.
+
+
